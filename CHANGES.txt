@@ -1,6 +1,7 @@
 # Change log
 
 Date          Version   Comment
+2026/12/28    3.9.8     Support Moodle 5.3; declare a property for PHP 8.2 (Tomo Tsuyuki).
 2025/04/23    3.9.7     Relax Moodle version requirement back to 3.9, not 5.0, as uploadlib was obsolete then anyway.
 2025/04/04    3.9.6     Remove dependency on uploadlib library.
 2022/10/26    3.9.5     Fix bug in checking for versions before 3.11.6.

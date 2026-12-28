@@ -28,9 +28,10 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2025042400;            // The current plugin version (Date: YYYYMMDDXX).
+$plugin->version   = 2026122800;            // The current plugin version (Date: YYYYMMDDXX).
 $plugin->maturity  = MATURITY_STABLE;       // Maturity level.
 $plugin->component  = 'qformat_wordtable';  // Plugin name.
-$plugin->release  = '3.9.7 (Build: 2025042400)';  // The current module release in human-readable form (x.y).
+$plugin->release  = '3.9.8 (Build: 2026122800)';  // The current module release in human-readable form (x.y).
 $plugin->requires = 2023041800;             // Requires Moodle 4.2 or higher.
+$plugin->supported = [405, 503];             // Tested with Moodle 4.5 to 5.3.
 $plugin->dependencies = ['booktool_wordimport' => 2020061500];
