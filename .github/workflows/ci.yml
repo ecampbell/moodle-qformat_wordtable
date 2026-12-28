@@ -55,7 +55,7 @@ jobs:
           sudo locale-gen en_AU.UTF-8
           echo "NVM_DIR=$HOME/.nvm" >> $GITHUB_ENV
       - name: Add the Word converter that this plugin depends on
-        run: moodle-plugin-ci add-plugin --branch moodle-5.3 flintglade-tools/moodle-booktool_wordimport
+        run: moodle-plugin-ci add-plugin ecampbell/moodle-booktool_wordimport
       - name: Install Moodle and the plugin
         run: moodle-plugin-ci install --plugin ./plugin --db-host=127.0.0.1
         env:
